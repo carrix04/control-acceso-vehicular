@@ -1,0 +1,7 @@
+{
+  "firebase_url": "https://TU-PROYECTO-default-rtdb.firebaseio.com",
+  "puerto": "/dev/cu.usbmodem5C843241121",
+  "camara": 0,
+  "distancia_entrada_cm": 15.0,
+  "distancia_salida_cm": 20.0
+}

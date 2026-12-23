@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.vercel
+config.json
+placas_cache.json
+*.jpg
+secrets.h
+
+# Datos personales y archivos pesados
+bitacora_accesos.csv
+*.zip
+*.docx
+respaldo_antes_dashboard_vivo/
