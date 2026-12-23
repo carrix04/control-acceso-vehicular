@@ -2,7 +2,8 @@
 
 Proyecto integrador de **Internet de las Cosas** (TID-2505), TecNM / Instituto Tecnológico de Ciudad Guzmán.
 
-**Autores:** Carlos Eduardo González Pérez (22290870) · Jairo Bernal Contreras (22290871)
+**Autores:** Carlos Eduardo González Pérez (22290870) 
+Jairo Bernal Contreras (22290871)
 
 ## Arquitectura
 
